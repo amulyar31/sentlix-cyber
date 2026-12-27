@@ -1,0 +1,6 @@
+{
+  "name": "SENTLIX",
+  "description": "Smart cybersecurity threat detection and analysis system for inspecting suspicious URLs and fraudulent messages using transparent heuristic rules and risk classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
